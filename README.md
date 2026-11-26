@@ -14,6 +14,8 @@ The application features a modern **Windows 11 Fluent Slate Dark Theme** with na
 
 ## 📸 Interface Screenshots
 
+[![Dashboard](screenshots/00_dashboard.png)](screenshots/00_dashboard.png)
+
 | **💬 AI Assistant & Diagnostics** | **🛡 12-Point Full PC Health Scan** |
 | :---: | :---: |
 | [![AI Assistant](screenshots/01_ai_assistant.png)](screenshots/01_ai_assistant.png) | [![Full PC Scan](screenshots/02_full_pc_scan.png)](screenshots/02_full_pc_scan.png) |
